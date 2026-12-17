@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lendi Institute - Department of CSE</title>
+</head>
+<body>
+    <header>
+        <h1>Lendi Institute of Engineering and Technology</h1>
+        <p><strong>Department of CSE</strong></p>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#timetable">Timetable</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About the Department</h2>
+            <p>
+                The <b>Department of Computer Science and Engineering</b> at Lendi Institute
+                provides quality education in computing and technology. It helps students
+                develop <i>problem-solving</i>, <u>programming</u>, and professional skills.
+            </p>
+            <p>
+                CSE <mark>innovates</mark> with emerging technologies.
+                The area of performance is measured in m<sup>2</sup>, while H<sub>2</sub>O
+                demonstrates the use of subscript text.
+            </p>
+            <img src="college.jpg"
+                 alt="College campus"
+                 width="500">
+            <p>
+                Visit the
+                <a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer">
+                    W3C website
+                </a>
+                for information about web standards.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Courses and Activities</h2>
+
+            <h3>Steps to join</h3>
+            <ol>
+                <li>Submit the admission application.</li>
+                <li>Complete document verification.</li>
+                <li>Attend counselling and confirm your course.</li>
+            </ol>
+
+            <h3>Laboratories</h3>
+            <ul>
+                <li>Programming Lab</li>
+                <li>
+                    Database Lab
+                    <ul>
+                        <li>MySQL</li>
+                        <li>MongoDB</li>
+                    </ul>
+                </li>
+                <li>Web Technology Lab</li>
+            </ul>
+
+            <h3>Departments</h3>
+            <dl>
+                <dt>CSE</dt>
+                <dd>Computer Science and Engineering</dd>
+                <dt>ECE</dt>
+                <dd>Electronics and Communication Engineering</dd>
+                <dt>EEE</dt>
+                <dd>Electrical and Electronics Engineering</dd>
+            </dl>
+        </section>
+
+        <section id="timetable">
+            <h2>Timetable</h2>
+            <table border="1" style="text-align:center">
+                <caption>Student data</caption>
+                <tr>
+                    <th rowspan="3">Day</th>
+                    <th colspan="3">Seminar</th>
+                </tr>
+                <tr>
+                    <th colspan="2">Schedule</th>
+                    <th rowspan="2">Topic</th>
+                </tr>
+                <tr>
+                    <th>Begin</th>
+                    <th>End</th>
+                </tr>
+                <tr>
+                    <td rowspan="2">Monday</td>
+                    <td rowspan="2">8:00 a.m.</td>
+                    <td rowspan="2">11:00 a.m.</td>
+                    <td>Introduction to JAVA</td>
+                </tr>
+                <tr>
+                    <td>Introduction to IDS</td>
+                </tr>
+                <tr>
+                    <td rowspan="3">Tuesday</td>
+                    <td>8:00 a.m.</td>
+                    <td>11:00 a.m.</td>
+                    <td rowspan="2">JAVA lab</td>
+                </tr>
+                <tr>
+                    <td>11:00 a.m.</td>
+                    <td>2:00 p.m.</td>
+                </tr>
+                <tr>
+                    <td>2:00 p.m.</td>
+                    <td>5:00 p.m.</td>
+                    <td>ACD</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>8:00 a.m.</td>
+                    <td>12:00 p.m.</td>
+                    <td>Introduction to JAVA</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact the Department</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <fieldset>
+                    <legend>Student category</legend>
+                    <label>
+                        <input type="radio" name="category" value="hosteler">
+                        Hosteler
+                    </label>
+                    <label>
+                        <input type="radio" name="category" value="dayscholar">
+                        Day scholar
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>Interested in</legend>
+                    <label>
+                        <input type="checkbox" name="interest" value="admission">
+                        Admission
+                    </label>
+                    <label>
+                        <input type="checkbox" name="interest" value="scholarship">
+                        Scholarship
+                    </label>
+                </fieldset>
+                <p>
+                    <label for="department">Department:</label>
+                    <select id="department" name="department" required>
+                        <option value="">Select a department</option>
+                        <option value="cse">CSE</option>
+                        <option value="ece">ECE</option>
+                        <option value="eee">EEE</option>
+                        <option value="civil">MECH</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+                </p>
+                <button type="submit">Send</button>
+                <button type="reset">Clear</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lendi Institute of Engineering and Technology</p>
+        <p>
+            <a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer">
+                W3C website
+            </a>
+        </p>
+    </footer>
+</body>
+</html>
